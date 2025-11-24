@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "degisken": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
